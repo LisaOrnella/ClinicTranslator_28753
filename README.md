@@ -1,4 +1,4 @@
-<!-- Before submitting: replace YOUR-USERNAME (3 places) and VIDEO_ID (3 places). -->
+﻿<!-- Before submitting: replace LisaOrnella (3 places) and VIDEO_ID (3 places). -->
 <p align="center">
   <img src="poster.png" alt="Clinic Translator poster" width="100%">
 </p>
@@ -20,17 +20,17 @@
 </p>
 
 <p align="center">
-  <a href="#-demo-video"><b>▶ Demo</b></a> &nbsp;•&nbsp;
-  <a href="#-download"><b>⬇ Download</b></a> &nbsp;•&nbsp;
-  <a href="#-features"><b>✨ Features</b></a> &nbsp;•&nbsp;
-  <a href="#-screenshots"><b>📱 Screenshots</b></a> &nbsp;•&nbsp;
-  <a href="#-how-it-is-built"><b>🏗 How it is built</b></a> &nbsp;•&nbsp;
-  <a href="#-run-it-yourself"><b>🛠 Run it yourself</b></a>
+  <a href="#-demo-video"><b>â–¶ Demo</b></a> &nbsp;â€¢&nbsp;
+  <a href="#-download"><b>â¬‡ Download</b></a> &nbsp;â€¢&nbsp;
+  <a href="#-features"><b>âœ¨ Features</b></a> &nbsp;â€¢&nbsp;
+  <a href="#-screenshots"><b>ðŸ“± Screenshots</b></a> &nbsp;â€¢&nbsp;
+  <a href="#-how-it-is-built"><b>ðŸ— How it is built</b></a> &nbsp;â€¢&nbsp;
+  <a href="#-run-it-yourself"><b>ðŸ›  Run it yourself</b></a>
 </p>
 
 ---
 
-## ▶ Demo video
+## â–¶ Demo video
 
 <p align="center">
   <a href="https://www.youtube.com/watch?v=VIDEO_ID">
@@ -50,10 +50,10 @@
 
 ---
 
-## ⬇ Download
+## â¬‡ Download
 
 <p align="center">
-  <a href="https://github.com/YOUR-USERNAME/ClinicTranslator_28753/releases/latest">
+  <a href="https://github.com/LisaOrnella/ClinicTranslator_28753/releases/latest">
     <img alt="Download the APK" src="https://img.shields.io/badge/Download-APK%20v1.0.0-1D5FD1?style=for-the-badge&logo=android&logoColor=white">
   </a>
 </p>
@@ -62,58 +62,58 @@ Open the link on an Android phone, download `app-release.apk`, and allow install
 
 ---
 
-## ✨ Features
+## âœ¨ Features
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🗣️ Two people, one screen</h3>
+      <h3>ðŸ—£ï¸ Two people, one screen</h3>
       The screen is split in two: the patient's side and the healthcare worker's side, each written
       entirely in that person's language. A coloured bar shows <b>whose turn it is</b>, and the turn passes
       automatically after every message. <b>Face-to-face mode</b> turns the patient's side upside down
       for two people sitting opposite each other.
     </td>
     <td width="50%" valign="top">
-      <h3>🤖 Safe AI translation</h3>
-      English ⇄ Kinyarwanda through a secure Cloud Function (Gemini). Every number and dose is checked:
+      <h3>ðŸ¤– Safe AI translation</h3>
+      English â‡„ Kinyarwanda through a secure Cloud Function (Gemini). Every number and dose is checked:
       if one changes, a red warning appears. Messages about medicine or allergies ask both people to confirm,
       and <b>Check meaning</b> translates the reply back so the speaker can verify it.
     </td>
   </tr>
   <tr>
     <td valign="top">
-      <h3>🎙️ Type, speak or listen</h3>
+      <h3>ðŸŽ™ï¸ Type, speak or listen</h3>
       Both people can tap a large microphone, speak, then fix the recognised text before sending.
       Translations can be read aloud with <b>Listen, Pause, Resume and Stop</b>. The microphone only turns on
       after a tap, and no audio is ever stored.
     </td>
     <td valign="top">
-      <h3>📖 Offline phrasebook</h3>
-      126 clinic phrases in 12 categories (greetings, symptoms, pain, emergencies, allergies, medication…)
+      <h3>ðŸ“– Offline phrasebook</h3>
+      126 clinic phrases in 12 categories (greetings, symptoms, pain, emergencies, allergies, medicationâ€¦)
       that work with no internet. Search in both languages, favourites, recently used, and a
       full-screen <b>Show</b> mode for noisy rooms.
     </td>
   </tr>
   <tr>
     <td valign="top">
-      <h3>🤝 Consent before saving</h3>
+      <h3>ðŸ¤ Consent before saving</h3>
       Nothing is saved unless <b>both</b> people tick their own box, with the explanation in both languages.
       The patient gets a 6-character reference code, and either side can delete the conversation.
     </td>
     <td valign="top">
-      <h3>🚩 Reports that improve the phrasebook</h3>
+      <h3>ðŸš© Reports that improve the phrasebook</h3>
       Anyone can report a wrong translation (5 categories). A <b>reviewer</b> approves or rejects it;
       approved corrections join the phrasebook as "Reviewed correction". Nothing is trusted automatically.
     </td>
   </tr>
   <tr>
     <td valign="top">
-      <h3>👩‍⚕️ Profiles</h3>
+      <h3>ðŸ‘©â€âš•ï¸ Profiles</h3>
       Sign up as a doctor, nurse, healthcare worker or patient. Add a profile picture, clinic,
       department, preferred language and a short bio; every change shows up live across the app.
     </td>
     <td valign="top">
-      <h3>🌗 Light and dark mode</h3>
+      <h3>ðŸŒ— Light and dark mode</h3>
       Light, Dark or System theme, 5 accent colours and 4 text sizes, all remembered after the app closes.
       Menus can also be shown in Kinyarwanda.
     </td>
@@ -124,7 +124,7 @@ Plus: sign up, log in, password reset, form validation, and loading / error + Re
 
 ---
 
-## 📱 Screenshots
+## ðŸ“± Screenshots
 
 <sub>Switch GitHub between light and dark mode and the screenshots below switch with it.</sub>
 
@@ -143,7 +143,7 @@ Plus: sign up, log in, password reset, form validation, and loading / error + Re
   </tr>
 </table>
 
-### 🌗 Light and dark mode
+### ðŸŒ— Light and dark mode
 
 <table>
   <tr>
@@ -163,11 +163,11 @@ Plus: sign up, log in, password reset, form validation, and loading / error + Re
   </tr>
 </table>
 
-**Settings → Appearance** switches between Light, Dark and System, picks one of 5 accent colours
+**Settings â†’ Appearance** switches between Light, Dark and System, picks one of 5 accent colours
 (Clinic Blue, Care Teal, Calm Indigo, Healing Green, Ocean) and sets the text size. The choice is saved on the phone.
 The two people keep fixed colours in both themes: **blue for the healthcare worker, green for the patient**.
 
-### 🎙️ Speech: type, speak or listen
+### ðŸŽ™ï¸ Speech: type, speak or listen
 
 <table>
   <tr>
@@ -177,7 +177,7 @@ The two people keep fixed colours in both themes: **blue for the healthcare work
 
 **How it works**
 
-1. The doctor taps the big **microphone**. It turns red and the bar says *Listening… speak now*, with live sound-level bars and a **Cancel** button.
+1. The doctor taps the big **microphone**. It turns red and the bar says *Listeningâ€¦ speak now*, with live sound-level bars and a **Cancel** button.
 2. The words appear in the text box and can be **edited** before tapping **Send**.
 3. The patient does the same on their side. The bar says *Byumvikanye. Reba inyandiko, uyikosore, wohereze* ("Recognised. Check the text, fix it, send").
 4. On the other side, **Listen** reads the translation aloud (**Pause / Resume / Stop**).
@@ -189,7 +189,7 @@ Many phones have no Kinyarwanda voice or recogniser. When one is missing, the ap
   </tr>
 </table>
 
-### 👩‍⚕️ Profile: how a doctor manages their profile
+### ðŸ‘©â€âš•ï¸ Profile: how a doctor manages their profile
 
 <table>
   <tr>
@@ -207,7 +207,7 @@ Many phones have no Kinyarwanda voice or recogniser. When one is missing, the ap
 
 ---
 
-## 🏗 How it is built
+## ðŸ— How it is built
 
 | Layer | Choice | Why |
 |---|---|---|
@@ -216,7 +216,7 @@ Many phones have no Kinyarwanda voice or recogniser. When one is missing, the ap
 | Auth | **Firebase Authentication** | Email and password, password reset, persistent sessions |
 | Database | **Cloud Firestore** | Live listeners for profile, history, reports; offline cache |
 | Security | **Firestore Security Rules** | Owner-only data, consent required to save, reviewer flag can't be self-granted |
-| AI | **Cloud Functions** (TypeScript) → **Gemini** | API key in Secret Manager, never in the app; server-side number check |
+| AI | **Cloud Functions** (TypeScript) â†’ **Gemini** | API key in Secret Manager, never in the app; server-side number check |
 | Images | **Cloudinary** (unsigned upload preset) | Profile pictures on the free plan; only the URL goes to Firestore |
 | Voice | `speech_to_text`, `flutter_tts` | Device speech recognition and read-aloud |
 | Offline | Bundled JSON + `shared_preferences` | Phrasebook, favourites, recents and settings work without internet |
@@ -225,13 +225,13 @@ Many phones have no Kinyarwanda voice or recogniser. When one is missing, the ap
 
 ```mermaid
 flowchart LR
-    UI["Screens<br/>(widgets)"] -- "watch / read" --> P["Providers<br/>Auth · Profile · Translator · Conversation<br/>Phrasebook · Favorites · Report · Audio · Voice · Theme · Language"]
+    UI["Screens<br/>(widgets)"] -- "watch / read" --> P["Providers<br/>Auth Â· Profile Â· Translator Â· Conversation<br/>Phrasebook Â· Favorites Â· Report Â· Audio Â· Voice Â· Theme Â· Language"]
     P -- "calls" --> S["Services"]
     S --> FA["Firebase Auth"]
     S --> FS[("Cloud Firestore")]
     S --> CF["Cloud Function<br/>translateText"] --> G["Gemini"]
     S --> CL["Cloudinary"]
-    S --> D["Device<br/>speech · TTS · gallery"]
+    S --> D["Device<br/>speech Â· TTS Â· gallery"]
     FS -. "live snapshots" .-> P
     P -. "notifyListeners()" .-> UI
 ```
@@ -240,19 +240,19 @@ flowchart LR
 
 ```
 lib/
-├── main.dart                 starts Firebase (or a safe setup screen if it isn't configured)
-├── app.dart                  providers, themes, MaterialApp
-├── core/
-│   ├── config/               app constants, disclaimer, Cloudinary settings
-│   ├── constants/            languages (en, rw only), roles, categories
-│   ├── theme/                colours, light and dark Material 3 themes
-│   ├── utils/                validators, translation safety check, phrase search
-│   └── widgets/              shared widgets, responsive layout
-├── models/                   AppUser, ChatMessage, Conversation, Phrase, TranslationReport
-├── providers/                all ChangeNotifier providers
-├── services/                 Firebase, Cloudinary, speech and TTS wrappers
-├── navigation/               named routes, bottom navigation / side rail
-└── screens/                  splash, onboarding, authentication, dashboard, translator,
+â”œâ”€â”€ main.dart                 starts Firebase (or a safe setup screen if it isn't configured)
+â”œâ”€â”€ app.dart                  providers, themes, MaterialApp
+â”œâ”€â”€ core/
+â”‚   â”œâ”€â”€ config/               app constants, disclaimer, Cloudinary settings
+â”‚   â”œâ”€â”€ constants/            languages (en, rw only), roles, categories
+â”‚   â”œâ”€â”€ theme/                colours, light and dark Material 3 themes
+â”‚   â”œâ”€â”€ utils/                validators, translation safety check, phrase search
+â”‚   â””â”€â”€ widgets/              shared widgets, responsive layout
+â”œâ”€â”€ models/                   AppUser, ChatMessage, Conversation, Phrase, TranslationReport
+â”œâ”€â”€ providers/                all ChangeNotifier providers
+â”œâ”€â”€ services/                 Firebase, Cloudinary, speech and TTS wrappers
+â”œâ”€â”€ navigation/               named routes, bottom navigation / side rail
+â””â”€â”€ screens/                  splash, onboarding, authentication, dashboard, translator,
                               phrasebook, conversations, profile, settings, admin
 functions/                    Cloud Function translateText (TypeScript) + tests
 firebase/                     firestore.rules, firestore.indexes.json
@@ -264,7 +264,7 @@ test/                         unit and widget tests
 
 | Collection | Holds | Who can access |
 |---|---|---|
-| `users/{uid}` | profile (name, role, clinic, bio, photo URL…) | the owner only; `isReviewer` can't be set from the app |
+| `users/{uid}` | profile (name, role, clinic, bio, photo URLâ€¦) | the owner only; `isReviewer` can't be set from the app |
 | `users/{uid}/favorites` | favourite phrase ids | the owner only |
 | `conversations/{id}` + `messages` | transcripts saved with consent | the owner only; creating one requires both consents |
 | `translationReports/{id}` | reported translations | the reporter reads their own; reviewers approve or reject |
@@ -274,7 +274,7 @@ Full rules: [`firebase/firestore.rules`](firebase/firestore.rules).
 
 ---
 
-## 🛠 Run it yourself
+## ðŸ›  Run it yourself
 
 **You need:** Flutter 3.44+, Android Studio with an emulator (Google Play image), Node.js 22, a Firebase project and a free Cloudinary account.
 
@@ -298,11 +298,11 @@ flutter run
 ```
 
 **Before the first run:**
-1. Firebase console → Authentication → enable **Email/Password**, and create a **Firestore** database.
-2. Cloudinary → Settings → Upload → add an **unsigned** upload preset named `clinic_translator_unsigned`, then put your cloud name in `lib/core/config/app_config.dart`.
-3. **AI translation (optional, needs the Firebase Blaze plan):** `firebase functions:secrets:set GEMINI_API_KEY`, then `cd functions && npm install && cd .. && firebase deploy --only functions`. Without it, choose **DEMO MODE** in Settings → Language & translation (phrasebook sentences only).
+1. Firebase console â†’ Authentication â†’ enable **Email/Password**, and create a **Firestore** database.
+2. Cloudinary â†’ Settings â†’ Upload â†’ add an **unsigned** upload preset named `clinic_translator_unsigned`, then put your cloud name in `lib/core/config/app_config.dart`.
+3. **AI translation (optional, needs the Firebase Blaze plan):** `firebase functions:secrets:set GEMINI_API_KEY`, then `cd functions && npm install && cd .. && firebase deploy --only functions`. Without it, choose **DEMO MODE** in Settings â†’ Language & translation (phrasebook sentences only).
 
-**Build the APK:** `flutter build apk --release` → `build/app/outputs/flutter-apk/app-release.apk`
+**Build the APK:** `flutter build apk --release` â†’ `build/app/outputs/flutter-apk/app-release.apk`
 
 **Tests:** `flutter test` and `cd functions && npm test`
 
@@ -310,7 +310,7 @@ Step-by-step guide, including the emulator microphone: [`docs/SETUP_GUIDE.md`](d
 
 ---
 
-## ⚠️ Limitations
+## âš ï¸ Limitations
 
 - AI translations can contain mistakes. Clinic Translator is a **communication aid**, not a diagnostic or prescribing tool: confirm doses, allergies and consent with qualified staff or a professional interpreter.
 - Kinyarwanda speech recognition and read-aloud depend on the phone; many devices don't have them.
@@ -318,7 +318,7 @@ Step-by-step guide, including the emulator microphone: [`docs/SETUP_GUIDE.md`](d
 
 ---
 
-## 👤 Author
+## ðŸ‘¤ Author
 
-**UWASE Lisa Ornella** · Student ID **28753**
-Mobile Programming capstone · Project 70: Clinic Translator · AUCA Innovation Center
+**UWASE Lisa Ornella** Â· Student ID **28753**
+Mobile Programming capstone Â· Project 70: Clinic Translator Â· AUCA Innovation Center
