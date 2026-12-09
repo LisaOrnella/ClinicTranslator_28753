@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "13822522202",
+    "project_id": "clinictranslator-e6c91",
+    "storage_bucket": "clinictranslator-e6c91.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:13822522202:android:74ddb912d935e7862ab963",
+        "android_client_info": {
+          "package_name": "com.clinictranslator.clinic_translator"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA_oPwws8LyiKiSBo0X2WNAesjmH-cihpU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:13822522202:android:e034742c07e22f722ab963",
+        "android_client_info": {
+          "package_name": "com.example.clinic_translator"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA_oPwws8LyiKiSBo0X2WNAesjmH-cihpU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

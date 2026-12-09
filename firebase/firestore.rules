@@ -1,0 +1,161 @@
+rules_version = '2';
+
+// Clinic Translator — Cloud Firestore security rules
+// Principle: every user reads and changes only their own data. Reviewers
+// (granted in the Firebase console, never by the app) manage reports and the
+// shared phrasebook.
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function signedIn() {
+      return request.auth != null;
+    }
+
+    function isUser(uid) {
+      return signedIn() && request.auth.uid == uid;
+    }
+
+    function isReviewer() {
+      return signedIn()
+        && exists(/databases/$(database)/documents/users/$(request.auth.uid))
+        && get(/databases/$(database)/documents/users/$(request.auth.uid)).data.get('isReviewer', false) == true;
+    }
+
+    function validLanguage(code) {
+      return code in ['en', 'rw'];
+    }
+
+    function validText(value, max) {
+      return value is string && value.size() > 0 && value.size() <= max;
+    }
+
+    function optionalText(data, field, max) {
+      return !(field in data) || data[field] == null || (data[field] is string && data[field].size() <= max);
+    }
+
+    // ---------- Users ----------
+    match /users/{uid} {
+      allow read: if isUser(uid);
+
+      allow create: if isUser(uid)
+        && request.resource.data.keys().hasOnly(
+             ['fullName', 'email', 'role', 'clinic', 'department', 'bio',
+              'preferredLanguage', 'photoUrl', 'isReviewer', 'createdAt', 'updatedAt'])
+        && validText(request.resource.data.fullName, 80)
+        && request.resource.data.email == request.auth.token.email
+        && request.resource.data.role in ['doctor', 'nurse', 'healthcare_worker', 'patient']
+        && validLanguage(request.resource.data.preferredLanguage)
+        && request.resource.data.isReviewer == false;
+
+      // Users may edit their profile but never their email, creation date or
+      // reviewer flag.
+      allow update: if isUser(uid)
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(
+             ['fullName', 'role', 'clinic', 'department', 'bio',
+              'preferredLanguage', 'photoUrl', 'updatedAt'])
+        && validText(request.resource.data.fullName, 80)
+        && request.resource.data.role in ['doctor', 'nurse', 'healthcare_worker', 'patient']
+        && validLanguage(request.resource.data.preferredLanguage)
+        && optionalText(request.resource.data, 'clinic', 80)
+        && optionalText(request.resource.data, 'department', 60)
+        && optionalText(request.resource.data, 'bio', 300);
+
+      allow delete: if false;
+
+      // Favourite phrase ids (document id = phrase id)
+      match /favorites/{phraseId} {
+        allow read, write: if isUser(uid);
+      }
+    }
+
+    // ---------- Conversations (saved only with consent) ----------
+    match /conversations/{conversationId} {
+      // resource == null lets a listener receive "deleted" instead of an error.
+      allow read: if signedIn() && (resource == null || resource.data.ownerId == request.auth.uid);
+
+      allow create: if signedIn()
+        && request.resource.data.ownerId == request.auth.uid
+        && request.resource.data.consent.staff == true
+        && request.resource.data.consent.patient == true
+        && validLanguage(request.resource.data.staffLanguage)
+        && validLanguage(request.resource.data.patientLanguage)
+        && validText(request.resource.data.title, 60)
+        && request.resource.data.referenceCode is string
+        && request.resource.data.referenceCode.size() == 6;
+
+      allow update: if signedIn()
+        && resource.data.ownerId == request.auth.uid
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(
+             ['messageCount', 'preview', 'updatedAt', 'title']);
+
+      allow delete: if signedIn() && resource.data.ownerId == request.auth.uid;
+
+      match /messages/{messageId} {
+        function ownsParent() {
+          return get(/databases/$(database)/documents/conversations/$(conversationId)).data.ownerId == request.auth.uid;
+        }
+        function ownsParentInBatch() {
+          // Works for the batch that creates the conversation and its messages together.
+          return getAfter(/databases/$(database)/documents/conversations/$(conversationId)).data.ownerId == request.auth.uid;
+        }
+
+        allow read: if signedIn() && ownsParent();
+
+        allow create: if signedIn() && ownsParentInBatch()
+          && request.resource.data.speaker in ['staff', 'patient']
+          && validLanguage(request.resource.data.sourceLanguage)
+          && validLanguage(request.resource.data.targetLanguage)
+          && validText(request.resource.data.originalText, 1000)
+          && request.resource.data.translatedText is string
+          && request.resource.data.translatedText.size() <= 4000;
+
+        // Only the "reported" flag may change after saving.
+        allow update: if signedIn() && ownsParent()
+          && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['reported']);
+
+        allow delete: if signedIn() && ownsParent();
+      }
+    }
+
+    // ---------- Translation reports ----------
+    match /translationReports/{reportId} {
+      allow create: if signedIn()
+        && request.resource.data.reporterId == request.auth.uid
+        && request.resource.data.status == 'pending'
+        && request.resource.data.category in
+             ['incorrect_meaning', 'missing_information', 'incorrect_medical_term', 'grammar_issue', 'other']
+        && validLanguage(request.resource.data.sourceLanguage)
+        && validLanguage(request.resource.data.targetLanguage)
+        && validText(request.resource.data.originalText, 1000)
+        && request.resource.data.translatedText is string
+        && optionalText(request.resource.data, 'suggestedCorrection', 1000)
+        && optionalText(request.resource.data, 'explanation', 500);
+
+      allow read: if signedIn()
+        && (resource.data.reporterId == request.auth.uid || isReviewer());
+
+      allow update: if isReviewer()
+        && request.resource.data.status in ['approved', 'rejected']
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(
+             ['status', 'reviewedBy', 'reviewedAt', 'reviewNote', 'phraseId'])
+        && request.resource.data.reviewedBy == request.auth.uid;
+
+      allow delete: if false;
+    }
+
+    // ---------- Shared phrasebook (reviewer-approved corrections) ----------
+    match /phrasebook/{phraseId} {
+      allow read: if signedIn();
+      allow create, update: if isReviewer()
+        && validText(request.resource.data.english, 500)
+        && validText(request.resource.data.kinyarwanda, 500)
+        && request.resource.data.category is string;
+      allow delete: if isReviewer();
+    }
+
+    // Everything else is closed.
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

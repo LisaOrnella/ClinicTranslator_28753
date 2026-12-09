@@ -1,0 +1,850 @@
+{
+ "version": 1,
+ "notice": "Communication aid only, not medical advice. Kinyarwanda phrases were drafted for this project and should be reviewed by a native-speaking health professional before clinical use.",
+ "categories": [
+  {
+   "id": "greetings",
+   "english": "Greetings",
+   "kinyarwanda": "Indamukanyo"
+  },
+  {
+   "id": "registration",
+   "english": "Registration",
+   "kinyarwanda": "Kwiyandikisha"
+  },
+  {
+   "id": "symptoms",
+   "english": "Symptoms",
+   "kinyarwanda": "Ibimenyetso"
+  },
+  {
+   "id": "pain",
+   "english": "Pain",
+   "kinyarwanda": "Ububabare"
+  },
+  {
+   "id": "emergencies",
+   "english": "Emergencies",
+   "kinyarwanda": "Ubutabazi bwihuse"
+  },
+  {
+   "id": "allergies",
+   "english": "Allergies",
+   "kinyarwanda": "Aleriji"
+  },
+  {
+   "id": "medication",
+   "english": "Medication",
+   "kinyarwanda": "Imiti"
+  },
+  {
+   "id": "history",
+   "english": "Medical history",
+   "kinyarwanda": "Amateka y'uburwayi"
+  },
+  {
+   "id": "directions",
+   "english": "Directions",
+   "kinyarwanda": "Icyerekezo"
+  },
+  {
+   "id": "appointments",
+   "english": "Appointments",
+   "kinyarwanda": "Gahunda"
+  },
+  {
+   "id": "instructions",
+   "english": "Instructions",
+   "kinyarwanda": "Amabwiriza"
+  },
+  {
+   "id": "general",
+   "english": "General",
+   "kinyarwanda": "Rusange"
+  }
+ ],
+ "phrases": [
+  {
+   "id": "greetings_01",
+   "category": "greetings",
+   "english": "Hello.",
+   "kinyarwanda": "Muraho."
+  },
+  {
+   "id": "greetings_02",
+   "category": "greetings",
+   "english": "Good morning.",
+   "kinyarwanda": "Mwaramutse."
+  },
+  {
+   "id": "greetings_03",
+   "category": "greetings",
+   "english": "Good afternoon. / Good evening.",
+   "kinyarwanda": "Mwiriwe.",
+   "explanation": "Used from about midday onwards."
+  },
+  {
+   "id": "greetings_04",
+   "category": "greetings",
+   "english": "Welcome.",
+   "kinyarwanda": "Murakaza neza."
+  },
+  {
+   "id": "greetings_05",
+   "category": "greetings",
+   "english": "How are you?",
+   "kinyarwanda": "Amakuru yawe?"
+  },
+  {
+   "id": "greetings_06",
+   "category": "greetings",
+   "english": "I am fine.",
+   "kinyarwanda": "Ni meza."
+  },
+  {
+   "id": "greetings_07",
+   "category": "greetings",
+   "english": "My name is ...",
+   "kinyarwanda": "Nitwa ..."
+  },
+  {
+   "id": "greetings_08",
+   "category": "greetings",
+   "english": "What is your name?",
+   "kinyarwanda": "Witwa nde?"
+  },
+  {
+   "id": "greetings_09",
+   "category": "greetings",
+   "english": "I am a nurse.",
+   "kinyarwanda": "Ndi umuforomo.",
+   "explanation": "A female nurse may say: Ndi umuforomokazi."
+  },
+  {
+   "id": "greetings_10",
+   "category": "greetings",
+   "english": "I am a doctor.",
+   "kinyarwanda": "Ndi muganga."
+  },
+  {
+   "id": "greetings_11",
+   "category": "greetings",
+   "english": "I am going to help you.",
+   "kinyarwanda": "Ngiye kugufasha."
+  },
+  {
+   "id": "greetings_12",
+   "category": "greetings",
+   "english": "Thank you.",
+   "kinyarwanda": "Murakoze."
+  },
+  {
+   "id": "greetings_13",
+   "category": "greetings",
+   "english": "Sorry for the wait.",
+   "kinyarwanda": "Mwihangane.",
+   "explanation": "Also means 'be patient' or 'sorry'."
+  },
+  {
+   "id": "greetings_14",
+   "category": "greetings",
+   "english": "Goodbye.",
+   "kinyarwanda": "Murabeho."
+  },
+  {
+   "id": "registration_01",
+   "category": "registration",
+   "english": "Is this your first time here?",
+   "kinyarwanda": "Ni ubwa mbere uje hano?"
+  },
+  {
+   "id": "registration_02",
+   "category": "registration",
+   "english": "How old are you?",
+   "kinyarwanda": "Ufite imyaka ingahe?"
+  },
+  {
+   "id": "registration_03",
+   "category": "registration",
+   "english": "When were you born?",
+   "kinyarwanda": "Wavutse ryari?"
+  },
+  {
+   "id": "registration_04",
+   "category": "registration",
+   "english": "Where do you live?",
+   "kinyarwanda": "Utuye he?"
+  },
+  {
+   "id": "registration_05",
+   "category": "registration",
+   "english": "What is your phone number?",
+   "kinyarwanda": "Nimero yawe ya telefoni ni iyihe?"
+  },
+  {
+   "id": "registration_06",
+   "category": "registration",
+   "english": "May I see your ID card?",
+   "kinyarwanda": "Nshobora kubona indangamuntu yawe?",
+   "explanation": "Indangamuntu is the Rwandan national ID card."
+  },
+  {
+   "id": "registration_07",
+   "category": "registration",
+   "english": "Do you have Mutuelle health insurance?",
+   "kinyarwanda": "Ufite mituweli?",
+   "explanation": "Mituweli = Mutuelle de Santé, community-based health insurance."
+  },
+  {
+   "id": "registration_08",
+   "category": "registration",
+   "english": "Who can we call if necessary?",
+   "kinyarwanda": "Ni nde twahamagara bibaye ngombwa?",
+   "explanation": "Asks for an emergency contact."
+  },
+  {
+   "id": "registration_09",
+   "category": "registration",
+   "english": "Write your name here.",
+   "kinyarwanda": "Andika izina ryawe hano."
+  },
+  {
+   "id": "registration_10",
+   "category": "registration",
+   "english": "Sign here.",
+   "kinyarwanda": "Shyira umukono hano."
+  },
+  {
+   "id": "symptoms_01",
+   "category": "symptoms",
+   "english": "What is bothering you?",
+   "kinyarwanda": "Ni iki kikubabaza?"
+  },
+  {
+   "id": "symptoms_02",
+   "category": "symptoms",
+   "english": "When did it start?",
+   "kinyarwanda": "Byatangiye ryari?"
+  },
+  {
+   "id": "symptoms_03",
+   "category": "symptoms",
+   "english": "Do you have a fever?",
+   "kinyarwanda": "Ufite umuriro?"
+  },
+  {
+   "id": "symptoms_04",
+   "category": "symptoms",
+   "english": "Are you coughing?",
+   "kinyarwanda": "Urakorora?"
+  },
+  {
+   "id": "symptoms_05",
+   "category": "symptoms",
+   "english": "Are you vomiting?",
+   "kinyarwanda": "Uraruka?"
+  },
+  {
+   "id": "symptoms_06",
+   "category": "symptoms",
+   "english": "Do you have diarrhoea?",
+   "kinyarwanda": "Urahitwa?"
+  },
+  {
+   "id": "symptoms_07",
+   "category": "symptoms",
+   "english": "Do you feel dizzy?",
+   "kinyarwanda": "Urumva isereri?"
+  },
+  {
+   "id": "symptoms_08",
+   "category": "symptoms",
+   "english": "Are you breathing well?",
+   "kinyarwanda": "Urahumeka neza?"
+  },
+  {
+   "id": "symptoms_09",
+   "category": "symptoms",
+   "english": "Are you eating well?",
+   "kinyarwanda": "Urya neza?"
+  },
+  {
+   "id": "symptoms_10",
+   "category": "symptoms",
+   "english": "Do you have a cold or flu?",
+   "kinyarwanda": "Ufite ibicurane?"
+  },
+  {
+   "id": "symptoms_11",
+   "category": "symptoms",
+   "english": "I have a fever.",
+   "kinyarwanda": "Mfite umuriro.",
+   "explanation": "A patient's answer."
+  },
+  {
+   "id": "symptoms_12",
+   "category": "symptoms",
+   "english": "I am coughing.",
+   "kinyarwanda": "Ndakorora.",
+   "explanation": "A patient's answer."
+  },
+  {
+   "id": "symptoms_13",
+   "category": "symptoms",
+   "english": "I have a headache.",
+   "kinyarwanda": "Ndababara umutwe.",
+   "explanation": "A patient's answer."
+  },
+  {
+   "id": "symptoms_14",
+   "category": "symptoms",
+   "english": "I have stomach pain.",
+   "kinyarwanda": "Ndababara mu nda.",
+   "explanation": "A patient's answer."
+  },
+  {
+   "id": "symptoms_15",
+   "category": "symptoms",
+   "english": "I feel weak.",
+   "kinyarwanda": "Numva nacitse intege.",
+   "explanation": "A patient's answer."
+  },
+  {
+   "id": "symptoms_16",
+   "category": "symptoms",
+   "english": "I feel dizzy.",
+   "kinyarwanda": "Ndumva isereri.",
+   "explanation": "A patient's answer."
+  },
+  {
+   "id": "pain_01",
+   "category": "pain",
+   "english": "Where does it hurt?",
+   "kinyarwanda": "Ni hehe hakubabaza?"
+  },
+  {
+   "id": "pain_02",
+   "category": "pain",
+   "english": "Show me where it hurts.",
+   "kinyarwanda": "Nyereka aho ubabara.",
+   "explanation": "Useful when words are hard: the patient can point."
+  },
+  {
+   "id": "pain_03",
+   "category": "pain",
+   "english": "How long have you had the pain?",
+   "kinyarwanda": "Ububabare bumaze igihe kingana iki?"
+  },
+  {
+   "id": "pain_04",
+   "category": "pain",
+   "english": "From 0 to 10, how strong is your pain?",
+   "kinyarwanda": "Kuva kuri 0 kugeza kuri 10, ububabare bwawe bungana iki?",
+   "explanation": "0 means no pain, 10 means the worst pain imaginable. Show the numbers on fingers if needed."
+  },
+  {
+   "id": "pain_05",
+   "category": "pain",
+   "english": "Is the pain very strong?",
+   "kinyarwanda": "Ububabare burakomeye cyane?"
+  },
+  {
+   "id": "pain_06",
+   "category": "pain",
+   "english": "Does the pain come and go?",
+   "kinyarwanda": "Ububabare buraza bukagenda?"
+  },
+  {
+   "id": "pain_07",
+   "category": "pain",
+   "english": "Does it get worse when you walk?",
+   "kinyarwanda": "Ububabare bwiyongera iyo ugenda?"
+  },
+  {
+   "id": "pain_08",
+   "category": "pain",
+   "english": "I am in a lot of pain.",
+   "kinyarwanda": "Ndababara cyane.",
+   "explanation": "A patient's answer."
+  },
+  {
+   "id": "pain_09",
+   "category": "pain",
+   "english": "I have chest pain.",
+   "kinyarwanda": "Ndababara mu gituza.",
+   "explanation": "Chest pain can be an emergency. Escalate immediately."
+  },
+  {
+   "id": "pain_10",
+   "category": "pain",
+   "english": "I have back pain.",
+   "kinyarwanda": "Ndababara umugongo.",
+   "explanation": "A patient's answer."
+  },
+  {
+   "id": "emergencies_01",
+   "category": "emergencies",
+   "english": "I need help!",
+   "kinyarwanda": "Ndakeneye ubufasha!"
+  },
+  {
+   "id": "emergencies_02",
+   "category": "emergencies",
+   "english": "Call a doctor quickly!",
+   "kinyarwanda": "Hamagara muganga vuba!"
+  },
+  {
+   "id": "emergencies_03",
+   "category": "emergencies",
+   "english": "Don't worry, we are helping you.",
+   "kinyarwanda": "Humura, turi kugufasha."
+  },
+  {
+   "id": "emergencies_04",
+   "category": "emergencies",
+   "english": "Do you have difficulty breathing?",
+   "kinyarwanda": "Ufite ikibazo cyo guhumeka?"
+  },
+  {
+   "id": "emergencies_05",
+   "category": "emergencies",
+   "english": "Are you bleeding?",
+   "kinyarwanda": "Uri kuva amaraso?"
+  },
+  {
+   "id": "emergencies_06",
+   "category": "emergencies",
+   "english": "Did you faint?",
+   "kinyarwanda": "Wigeze guta ubwenge?"
+  },
+  {
+   "id": "emergencies_07",
+   "category": "emergencies",
+   "english": "Do not move.",
+   "kinyarwanda": "Ntunyeganyege."
+  },
+  {
+   "id": "emergencies_08",
+   "category": "emergencies",
+   "english": "You need emergency care.",
+   "kinyarwanda": "Ukeneye ubutabazi bwihuse."
+  },
+  {
+   "id": "emergencies_09",
+   "category": "emergencies",
+   "english": "We are taking you to the hospital.",
+   "kinyarwanda": "Turakujyana mu bitaro."
+  },
+  {
+   "id": "emergencies_10",
+   "category": "emergencies",
+   "english": "Is there a family member we can call?",
+   "kinyarwanda": "Hari uwo mu muryango wawe twahamagara?"
+  },
+  {
+   "id": "allergies_01",
+   "category": "allergies",
+   "english": "Do you have any allergies?",
+   "kinyarwanda": "Ufite aleriji?",
+   "explanation": "Aleriji (from 'allergie') is the word most widely understood in clinics."
+  },
+  {
+   "id": "allergies_02",
+   "category": "allergies",
+   "english": "Are you allergic to any medicine?",
+   "kinyarwanda": "Hari imiti igutera aleriji?"
+  },
+  {
+   "id": "allergies_03",
+   "category": "allergies",
+   "english": "Are you allergic to any food?",
+   "kinyarwanda": "Hari ibiryo bigutera aleriji?"
+  },
+  {
+   "id": "allergies_04",
+   "category": "allergies",
+   "english": "What happens when you have the allergic reaction?",
+   "kinyarwanda": "Iyo aleriji igufashe, bigenda bite?"
+  },
+  {
+   "id": "allergies_05",
+   "category": "allergies",
+   "english": "I am allergic to penicillin.",
+   "kinyarwanda": "Mfite aleriji ya penisiline.",
+   "explanation": "Always record allergies in the patient file as well."
+  },
+  {
+   "id": "allergies_06",
+   "category": "allergies",
+   "english": "I have no allergies.",
+   "kinyarwanda": "Nta aleriji mfite."
+  },
+  {
+   "id": "medication_01",
+   "category": "medication",
+   "english": "Do you take any medicine regularly?",
+   "kinyarwanda": "Hari imiti usanzwe ufata?"
+  },
+  {
+   "id": "medication_02",
+   "category": "medication",
+   "english": "Did you take your medicine today?",
+   "kinyarwanda": "Wafashe imiti uyu munsi?"
+  },
+  {
+   "id": "medication_03",
+   "category": "medication",
+   "english": "Take 1 tablet 3 times a day.",
+   "kinyarwanda": "Fata ikinini 1 inshuro 3 ku munsi.",
+   "explanation": "Doses are written in digits on purpose. Confirm them with the prescription."
+  },
+  {
+   "id": "medication_04",
+   "category": "medication",
+   "english": "Take this medicine every 8 hours.",
+   "kinyarwanda": "Fata uyu muti buri masaha 8."
+  },
+  {
+   "id": "medication_05",
+   "category": "medication",
+   "english": "Take the medicine after eating.",
+   "kinyarwanda": "Fata imiti nyuma yo kurya."
+  },
+  {
+   "id": "medication_06",
+   "category": "medication",
+   "english": "Take the medicine before eating.",
+   "kinyarwanda": "Fata imiti mbere yo kurya."
+  },
+  {
+   "id": "medication_07",
+   "category": "medication",
+   "english": "Finish all the medicine, even if you feel better.",
+   "kinyarwanda": "Uzarangize imiti yose, nubwo waba wumva worohewe.",
+   "explanation": "Important for antibiotics."
+  },
+  {
+   "id": "medication_08",
+   "category": "medication",
+   "english": "Do not drink alcohol while taking this medicine.",
+   "kinyarwanda": "Ntukanywe inzoga mu gihe ufata uyu muti."
+  },
+  {
+   "id": "medication_09",
+   "category": "medication",
+   "english": "This medicine can make you sleepy.",
+   "kinyarwanda": "Uyu muti ushobora gutera ibitotsi."
+  },
+  {
+   "id": "medication_10",
+   "category": "medication",
+   "english": "Keep medicine where children cannot reach it.",
+   "kinyarwanda": "Bika imiti ahantu abana batagera."
+  },
+  {
+   "id": "history_01",
+   "category": "history",
+   "english": "Do you have diabetes?",
+   "kinyarwanda": "Urwaye diyabete?"
+  },
+  {
+   "id": "history_02",
+   "category": "history",
+   "english": "Do you have high blood pressure?",
+   "kinyarwanda": "Ufite umuvuduko w'amaraso ukabije?"
+  },
+  {
+   "id": "history_03",
+   "category": "history",
+   "english": "Do you have a long-term illness?",
+   "kinyarwanda": "Hari indwara idakira ufite?"
+  },
+  {
+   "id": "history_04",
+   "category": "history",
+   "english": "Have you ever had surgery?",
+   "kinyarwanda": "Wigeze ubagwa?"
+  },
+  {
+   "id": "history_05",
+   "category": "history",
+   "english": "Have you ever been admitted to hospital?",
+   "kinyarwanda": "Wigeze urwarira mu bitaro?"
+  },
+  {
+   "id": "history_06",
+   "category": "history",
+   "english": "Have you ever had tuberculosis?",
+   "kinyarwanda": "Wigeze urwara igituntu?"
+  },
+  {
+   "id": "history_07",
+   "category": "history",
+   "english": "Have you had malaria recently?",
+   "kinyarwanda": "Waba warwaye malariya vuba aha?"
+  },
+  {
+   "id": "history_08",
+   "category": "history",
+   "english": "Are you vaccinated?",
+   "kinyarwanda": "Warakingiwe?"
+  },
+  {
+   "id": "history_09",
+   "category": "history",
+   "english": "Are you pregnant, or could you be pregnant?",
+   "kinyarwanda": "Uratwite cyangwa ushobora kuba utwite?",
+   "explanation": "Ask privately and respectfully."
+  },
+  {
+   "id": "history_10",
+   "category": "history",
+   "english": "When was your last menstrual period?",
+   "kinyarwanda": "Ni ryari uheruka kujya mu mihango?",
+   "explanation": "Ask privately and respectfully."
+  },
+  {
+   "id": "directions_01",
+   "category": "directions",
+   "english": "Follow me.",
+   "kinyarwanda": "Nkurikira."
+  },
+  {
+   "id": "directions_02",
+   "category": "directions",
+   "english": "Wait here.",
+   "kinyarwanda": "Tegereza hano."
+  },
+  {
+   "id": "directions_03",
+   "category": "directions",
+   "english": "Please wait in the waiting room.",
+   "kinyarwanda": "Tegereza mu cyumba cyo gutegererezamo."
+  },
+  {
+   "id": "directions_04",
+   "category": "directions",
+   "english": "Go to reception.",
+   "kinyarwanda": "Jya ku kwakira abarwayi."
+  },
+  {
+   "id": "directions_05",
+   "category": "directions",
+   "english": "Go to the laboratory.",
+   "kinyarwanda": "Jya muri laboratwari."
+  },
+  {
+   "id": "directions_06",
+   "category": "directions",
+   "english": "Go to the pharmacy.",
+   "kinyarwanda": "Jya kuri farumasi."
+  },
+  {
+   "id": "directions_07",
+   "category": "directions",
+   "english": "It is the second door on the right.",
+   "kinyarwanda": "Ni umuryango wa kabiri iburyo."
+  },
+  {
+   "id": "directions_08",
+   "category": "directions",
+   "english": "Turn left.",
+   "kinyarwanda": "Kata ibumoso."
+  },
+  {
+   "id": "directions_09",
+   "category": "directions",
+   "english": "The toilet is over there.",
+   "kinyarwanda": "Ubwiherero buri hariya."
+  },
+  {
+   "id": "appointments_01",
+   "category": "appointments",
+   "english": "Come back tomorrow.",
+   "kinyarwanda": "Uzagaruke ejo."
+  },
+  {
+   "id": "appointments_02",
+   "category": "appointments",
+   "english": "Come back in 7 days.",
+   "kinyarwanda": "Uzagaruke nyuma y'iminsi 7."
+  },
+  {
+   "id": "appointments_03",
+   "category": "appointments",
+   "english": "Come back on the date we write for you.",
+   "kinyarwanda": "Uzagaruke ku itariki tukwandikira."
+  },
+  {
+   "id": "appointments_04",
+   "category": "appointments",
+   "english": "Bring your clinic card.",
+   "kinyarwanda": "Uzazane ikarita yawe y'ivuriro."
+  },
+  {
+   "id": "appointments_05",
+   "category": "appointments",
+   "english": "Come before 9 o'clock in the morning.",
+   "kinyarwanda": "Uzaze mbere ya saa tatu za mu gitondo.",
+   "explanation": "Careful: Kinyarwanda counts hours from 6 a.m., so 'saa tatu' means 9:00 a.m. Always confirm times."
+  },
+  {
+   "id": "appointments_06",
+   "category": "appointments",
+   "english": "Come without eating anything that morning.",
+   "kinyarwanda": "Uzaze utariye icyo ari cyo cyose muri icyo gitondo.",
+   "explanation": "For fasting blood tests."
+  },
+  {
+   "id": "instructions_01",
+   "category": "instructions",
+   "english": "Please sit down.",
+   "kinyarwanda": "Mwicare."
+  },
+  {
+   "id": "instructions_02",
+   "category": "instructions",
+   "english": "Stand up.",
+   "kinyarwanda": "Haguruka."
+  },
+  {
+   "id": "instructions_03",
+   "category": "instructions",
+   "english": "Lie down here.",
+   "kinyarwanda": "Ryama hano."
+  },
+  {
+   "id": "instructions_04",
+   "category": "instructions",
+   "english": "Open your mouth.",
+   "kinyarwanda": "Asamura."
+  },
+  {
+   "id": "instructions_05",
+   "category": "instructions",
+   "english": "Breathe in deeply.",
+   "kinyarwanda": "Humeka cyane."
+  },
+  {
+   "id": "instructions_06",
+   "category": "instructions",
+   "english": "Take off your shirt, please.",
+   "kinyarwanda": "Kuramo ishati, ndakwinginze."
+  },
+  {
+   "id": "instructions_07",
+   "category": "instructions",
+   "english": "I am going to take your temperature.",
+   "kinyarwanda": "Ngiye kugupima umuriro."
+  },
+  {
+   "id": "instructions_08",
+   "category": "instructions",
+   "english": "I am going to measure your blood pressure.",
+   "kinyarwanda": "Ngiye gupima umuvuduko w'amaraso yawe."
+  },
+  {
+   "id": "instructions_09",
+   "category": "instructions",
+   "english": "I need to take a blood sample.",
+   "kinyarwanda": "Ngiye gufata amaraso yo gupima."
+  },
+  {
+   "id": "instructions_10",
+   "category": "instructions",
+   "english": "Drink a lot of water.",
+   "kinyarwanda": "Nywa amazi menshi."
+  },
+  {
+   "id": "instructions_11",
+   "category": "instructions",
+   "english": "Get enough rest.",
+   "kinyarwanda": "Ruhuka bihagije."
+  },
+  {
+   "id": "instructions_12",
+   "category": "instructions",
+   "english": "Do not eat before the test.",
+   "kinyarwanda": "Ntugire icyo urya mbere y'ikizamini."
+  },
+  {
+   "id": "general_01",
+   "category": "general",
+   "english": "Do you understand?",
+   "kinyarwanda": "Urumva?"
+  },
+  {
+   "id": "general_02",
+   "category": "general",
+   "english": "I understand.",
+   "kinyarwanda": "Ndabyumva."
+  },
+  {
+   "id": "general_03",
+   "category": "general",
+   "english": "I don't understand.",
+   "kinyarwanda": "Sinumva."
+  },
+  {
+   "id": "general_04",
+   "category": "general",
+   "english": "Yes.",
+   "kinyarwanda": "Yego."
+  },
+  {
+   "id": "general_05",
+   "category": "general",
+   "english": "No.",
+   "kinyarwanda": "Oya."
+  },
+  {
+   "id": "general_06",
+   "category": "general",
+   "english": "Please repeat.",
+   "kinyarwanda": "Subiramo, ndakwinginze."
+  },
+  {
+   "id": "general_07",
+   "category": "general",
+   "english": "Please speak slowly.",
+   "kinyarwanda": "Vuga buhoro."
+  },
+  {
+   "id": "general_08",
+   "category": "general",
+   "english": "Wait a moment.",
+   "kinyarwanda": "Tegereza gato."
+  },
+  {
+   "id": "general_09",
+   "category": "general",
+   "english": "Do you have a question?",
+   "kinyarwanda": "Ufite ikibazo?"
+  },
+  {
+   "id": "general_10",
+   "category": "general",
+   "english": "Don't be afraid.",
+   "kinyarwanda": "Ntugire ubwoba."
+  },
+  {
+   "id": "general_11",
+   "category": "general",
+   "english": "Is someone here with you?",
+   "kinyarwanda": "Hari umuntu muri kumwe?"
+  },
+  {
+   "id": "general_12",
+   "category": "general",
+   "english": "We need an interpreter.",
+   "kinyarwanda": "Dukeneye umusemuzi.",
+   "explanation": "Use a professional interpreter for consent forms and serious diagnoses."
+  },
+  {
+   "id": "general_13",
+   "category": "general",
+   "english": "What you tell us stays confidential.",
+   "kinyarwanda": "Ibyo utubwira bigirwa ibanga."
+  }
+ ]
+}
